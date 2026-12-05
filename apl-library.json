@@ -1,0 +1,20 @@
+{
+  "name": "ytmusicapi",
+  "package": "ytmusicapi",
+  "version": "1.0.0",
+  "title": "مكتبة ytmusicapi — مكتبة ytmusicapi للغة APL للغة APL",
+  "description": "مكتبة ytmusicapi للغة APL. كلمات عربية للغة APL تلف حزمة ytmusicapi.",
+  "entry": "ytmusicapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ytmusicapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ytmusicapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ytmusicapi"
+}

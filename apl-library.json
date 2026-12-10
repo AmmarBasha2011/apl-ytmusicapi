@@ -3,7 +3,7 @@
  "package": "ytmusicapi",
  "version": "1.0.0",
  "title": "مكتبة ytmusicapi للغة APL",
- "description": "مكتبة ytmusicapi للغة APL. كلمات عربية للغة APL تلف حزمة ytmusicapi.",
+ "description": "قراءة بيانات YouTube Music بواجهة غير رسمية بأسماء عربية: القوائم والبحث.",
  "entry": "ytmusicapi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
